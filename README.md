@@ -79,7 +79,7 @@ HTTP-Cats/
 
 1. Clone this repository:
 
-git 
+ https://sudhakarvelmurugan-v.github.io/Using-API-Status-Code-Fetch-the-Cat-Images/
 
 2. Open the project folder.
 
@@ -87,9 +87,9 @@ git
 
 4. Enter an HTTP status code and explore the application.
 
-🌐 Live Demo
+🌐 Live Demo with vercel:
 
-hh
+https://using-api-status-code-fetch-the-cat.vercel.app/
 
 📚 Learning Outcomes
 
