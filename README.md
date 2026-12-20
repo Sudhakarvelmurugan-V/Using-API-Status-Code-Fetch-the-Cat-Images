@@ -91,6 +91,10 @@ HTTP-Cats/
 
 https://using-api-status-code-fetch-the-cat.vercel.app/
 
+Linkedin:
+
+https://www.linkedin.com/in/sudhakar-v612
+
 📚 Learning Outcomes
 
 Through this project, I learned:
